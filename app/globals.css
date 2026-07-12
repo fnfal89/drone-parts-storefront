@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*
+ * Theme bridge.
+ *
+ * The root layout injects a <style> block that sets --sj-* variables from
+ * data/store.json (siteMeta.theme). Tailwind utilities below are mapped onto
+ * those variables, so changing colors in store.json restyles the whole site —
+ * no component or CSS edits needed.
+ *
+ * Token vocabulary (niche-agnostic):
+ *   canvas   — page background          surface — cards / panels
+ *   raised   — hovered / elevated       line    — borders & rules
+ *   ink      — primary text             muted   — secondary text
+ *   primary  — brand action color       primary-ink — text on primary
+ *   accent   — secondary highlight
+ */
+@theme inline {
+  --color-canvas: var(--sj-canvas);
+  --color-surface: var(--sj-surface);
+  --color-raised: var(--sj-raised);
+  --color-line: var(--sj-line);
+  --color-ink: var(--sj-ink);
+  --color-muted: var(--sj-muted);
+  --color-primary: var(--sj-primary);
+  --color-primary-ink: var(--sj-primary-ink);
+  --color-accent: var(--sj-accent);
+
+  --font-display: var(--font-display-src), system-ui, sans-serif;
+  --font-body: var(--font-body-src), system-ui, sans-serif;
+  --font-mono: var(--font-mono-src), ui-monospace, monospace;
+
+  --radius-card: var(--sj-radius);
+}
+
+::selection {
+  background: var(--sj-primary);
+  color: var(--sj-primary-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--sj-primary);
+  outline-offset: 2px;
+}
+
+/* Silkscreen grid — the "component footprint" texture used in hero panels. */
+.bg-grid {
+  background-image:
+    linear-gradient(var(--sj-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--sj-line) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.mask-fade-b {
+  mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

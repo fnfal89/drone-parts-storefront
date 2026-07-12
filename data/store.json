@@ -1,0 +1,558 @@
+{
+  "siteMeta": {
+    "brandName": "Propwash Supply",
+    "tagline": "Parts that keep you in the air",
+    "description": "Performance drone parts for FPV pilots and builders — propellers, brushless motors, ESCs, flight controllers, LiPo batteries, frames and FPV gear. Bench-tested, shipped fast.",
+    "lang": "en",
+    "locale": "en-US",
+    "currency": "USD",
+    "logo": { "src": "/images/logo.png", "alt": "Propwash Supply quadcopter mark" },
+    "heroImage": { "src": "/images/hero.jpg", "alt": "Schematic-style render of a 5-inch FPV quad build plate" },
+    "ogImage": "/images/og.jpg",
+    "announcement": "Free U.S. shipping over $99 · Same-day dispatch before 2 pm ET",
+    "nav": [
+      { "label": "Shop", "href": "/shop" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "theme": {
+      "colors": {
+        "background": "#0C1210",
+        "surface": "#121B16",
+        "surfaceRaised": "#182420",
+        "border": "#26382E",
+        "text": "#ECF4ED",
+        "textMuted": "#9BB0A2",
+        "primary": "#EC8B3F",
+        "primaryContrast": "#221007",
+        "accent": "#E5C05B"
+      },
+      "radius": "0.6rem"
+    },
+    "checkout": {
+      "shippingCountries": ["US", "CA", "GB", "AU", "DE", "FR", "NL"]
+    },
+    "valueProps": [
+      {
+        "icon": "truck",
+        "title": "Same-day dispatch",
+        "text": "Order before 2 pm ET and it ships today. Free U.S. shipping on orders over $99."
+      },
+      {
+        "icon": "shield",
+        "title": "Bench-tested parts",
+        "text": "Every SKU gets spun up, smoke-checked and flown before it earns a listing."
+      },
+      {
+        "icon": "chat",
+        "title": "Pilot support",
+        "text": "Stuck mid-build? Email us a photo of the bench — a pilot replies within one business day."
+      },
+      {
+        "icon": "rotate",
+        "title": "30-day returns",
+        "text": "Unflown parts come back free within 30 days. No restocking fees, no forms."
+      }
+    ],
+    "copy": {
+      "common": {
+        "home": "Home",
+        "skipToContent": "Skip to content",
+        "menu": "Menu",
+        "close": "Close",
+        "cart": "Cart",
+        "openCart": "Open cart",
+        "inStock": "In stock",
+        "outOfStock": "Out of stock",
+        "viewAll": "View all"
+      },
+      "home": {
+        "heroKicker": "FPV parts and gear",
+        "heroHeadline": "Parts that keep you in the air.",
+        "heroSub": "Props, motors, ESCs, stacks, packs and FPV gear — picked by pilots who fly what they sell, priced without the hobby tax.",
+        "heroCtaPrimary": "Shop all parts",
+        "heroCtaSecondary": "How we test",
+        "categoriesTag": "Catalog",
+        "categoriesHeading": "Shop by category",
+        "featuredTag": "Crew picks",
+        "featuredHeading": "Featured gear",
+        "featuredSub": "The parts that end up on our own builds, order after order.",
+        "valueTag": "Why us",
+        "valueHeading": "Built for builders",
+        "ctaBannerHeading": "Starting a fresh build?",
+        "ctaBannerText": "Pick a frame, choose your stack, and fill the gaps — everything here plays nicely together.",
+        "ctaBannerButton": "Start in the shop"
+      },
+      "shop": {
+        "metaTitle": "Shop drone parts",
+        "metaDescription": "Browse FPV propellers, brushless motors, ESCs, flight controllers, LiPo batteries, frames and FPV gear. Bench-tested and shipped same day.",
+        "heading": "All parts",
+        "sub": "Every SKU in the catalog. Filter by category or search by name, spec or keyword.",
+        "searchPlaceholder": "Search parts, specs, keywords…",
+        "allLabel": "All",
+        "resultsLabel": "parts",
+        "emptyHeading": "Nothing matches that search",
+        "emptyText": "Try a shorter keyword, or clear the search to see the full catalog."
+      },
+      "product": {
+        "specsHeading": "Specifications",
+        "addToCart": "Add to cart",
+        "added": "Added to cart",
+        "qtyLabel": "Quantity",
+        "shippingNote": "Ships same day on orders before 2 pm ET.",
+        "outOfStockNote": "This part is out of stock. Check back soon — restocks land weekly.",
+        "relatedHeading": "More in this category",
+        "backToShop": "Back to shop"
+      },
+      "cart": {
+        "metaTitle": "Your cart",
+        "heading": "Your cart",
+        "emptyHeading": "Your cart is empty",
+        "emptyText": "Nothing on the bench yet. Head to the shop and start a parts list.",
+        "emptyCta": "Browse parts",
+        "itemLabel": "Item",
+        "removeLabel": "Remove",
+        "subtotalLabel": "Subtotal",
+        "checkoutButton": "Checkout with Stripe",
+        "processing": "Opening secure checkout…",
+        "checkoutNote": "Shipping and taxes are calculated at checkout.",
+        "secureNote": "Payments are handled by Stripe. Card details never touch this site.",
+        "checkoutError": "Checkout could not start. Give it another try in a moment."
+      },
+      "order": {
+        "metaTitle": "Order confirmed",
+        "heading": "Order confirmed",
+        "message": "Thanks for the order — the bench crew is already packing it. A receipt is on its way to your inbox.",
+        "summaryHeading": "Order summary",
+        "totalLabel": "Total paid",
+        "emailLabel": "Receipt sent to",
+        "fallbackText": "Your payment went through. If a confirmation email does not arrive within a few minutes, reach out and we will chase it down.",
+        "continueButton": "Keep browsing"
+      },
+      "about": {
+        "metaTitle": "About us",
+        "metaDescription": "Propwash Supply is a small crew of FPV pilots selling the parts we actually fly — bench-tested motors, ESCs, packs and gear, shipped same day.",
+        "tag": "The crew",
+        "heading": "Built by pilots, for pilots.",
+        "paragraphs": [
+          "Propwash Supply started the way most FPV things do: a garage, a pile of bent props, and a group chat arguing about motor KV. We got tired of ordering parts that arrived late, arrived wrong, or arrived dead on the bench — so we started stocking the ones that survived our own builds.",
+          "Every part in this catalog has been spun up, smoke-checked and flown by someone on the crew before it gets a listing. If a batch drifts out of spec, it does not ship. That is the whole quality program, and it works better than a badge ever did.",
+          "We keep the catalog tight on purpose. Fewer SKUs, all of them proven, all of them in stock and ready to leave the shelf the same day you order. Less time waiting on parts means more time flying — which is the entire point."
+        ],
+        "stats": [
+          { "value": "4,200+", "label": "Orders shipped" },
+          { "value": "120+", "label": "SKUs bench-tested" },
+          { "value": "24 h", "label": "Average support reply" }
+        ]
+      },
+      "contact": {
+        "metaTitle": "Contact",
+        "metaDescription": "Get in touch with Propwash Supply — build help, order questions and returns. A pilot replies within one business day.",
+        "tag": "Get in touch",
+        "heading": "Talk to a pilot.",
+        "sub": "Build questions, order updates, returns — email is fastest. Send a photo of the bench if something looks wrong and we will figure it out together.",
+        "emailLabel": "Email",
+        "email": "hello@propwash.example",
+        "emailNote": "Replies within one business day",
+        "phoneLabel": "Phone",
+        "phone": "+1 (555) 010-4400",
+        "phoneNote": "Mon–Fri, 9 am – 5 pm ET",
+        "addressLabel": "Workshop",
+        "address": "Unit 7, 1420 Hangar Row, Orlando, FL 32809",
+        "addressNote": "Online orders only — no walk-ins",
+        "emailCta": "Email the crew",
+        "social": [
+          { "label": "Instagram", "href": "#" },
+          { "label": "YouTube", "href": "#" },
+          { "label": "Discord", "href": "#" }
+        ]
+      },
+      "notFound": {
+        "heading": "Lost signal",
+        "text": "That page does not exist — or it flew out of range. Head back and re-arm.",
+        "cta": "Back to home"
+      },
+      "footer": {
+        "blurb": "Performance drone parts, bench-tested by the pilots who sell them.",
+        "shopHeading": "Shop",
+        "companyHeading": "Company",
+        "finePrint": "Prices in USD. Payments are processed by Stripe — card details never touch our servers."
+      }
+    }
+  },
+  "categories": [
+    {
+      "slug": "propellers",
+      "name": "Propellers",
+      "description": "Tri-blade freestyle props and efficient long-range blades, balanced from the factory.",
+      "image": { "src": "/images/categories/propellers.jpg", "alt": "Propellers category tile" }
+    },
+    {
+      "slug": "motors",
+      "name": "Motors",
+      "description": "Brushless motors from micro 1404s to 2207 freestyle workhorses, wound for punch and smoothness.",
+      "image": { "src": "/images/categories/motors.jpg", "alt": "Brushless motors category tile" }
+    },
+    {
+      "slug": "escs",
+      "name": "ESCs",
+      "description": "4-in-1 electronic speed controllers running modern AM32 firmware, with real current headroom.",
+      "image": { "src": "/images/categories/escs.jpg", "alt": "ESCs category tile" }
+    },
+    {
+      "slug": "flight-controllers",
+      "name": "Flight Controllers",
+      "description": "F7 and F405 boards with clean gyros, generous UARTs and soft-mounted IMUs.",
+      "image": { "src": "/images/categories/flight-controllers.jpg", "alt": "Flight controllers category tile" }
+    },
+    {
+      "slug": "batteries",
+      "name": "Batteries",
+      "description": "High-discharge LiPo packs that hold voltage under punch-outs, graded cell by cell.",
+      "image": { "src": "/images/categories/batteries.jpg", "alt": "LiPo batteries category tile" }
+    },
+    {
+      "slug": "fpv",
+      "name": "FPV Gear",
+      "description": "Goggles, cameras and video transmitters — the analog video chain, done properly.",
+      "image": { "src": "/images/categories/fpv.jpg", "alt": "FPV gear category tile" }
+    },
+    {
+      "slug": "frames",
+      "name": "Frames",
+      "description": "T700 carbon frames with replaceable arms and hardware that survives the crash log.",
+      "image": { "src": "/images/categories/frames.jpg", "alt": "Frames category tile" }
+    }
+  ],
+  "products": [
+    {
+      "id": "cyclone-5143-props",
+      "sku": "PWS-PR-5143",
+      "name": "Cyclone 5.1x4.3x3 Propellers (Set of 4)",
+      "category": "propellers",
+      "price": 4.49,
+      "description": "A tri-blade freestyle prop with a steep 4.3 pitch that bites hard out of corners and stays composed in propwash. Molded from tough polycarbonate that flexes through pole taps instead of snapping, and balanced well enough to run straight off the tree.",
+      "images": [
+        { "src": "/images/products/cyclone-5143-props-1.jpg", "alt": "Cyclone 5.1x4.3x3 tri-blade propeller set, front view" },
+        { "src": "/images/products/cyclone-5143-props-2.jpg", "alt": "Cyclone 5.1x4.3x3 propeller hub and blade detail" }
+      ],
+      "specs": {
+        "Size": "5.1 inch",
+        "Pitch": "4.3",
+        "Blades": "3",
+        "Hub": "5 mm, M5 mount",
+        "Weight": "4.1 g per prop",
+        "Material": "Polycarbonate",
+        "Set": "2x CW + 2x CCW"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "glide-7040-props",
+      "sku": "PWS-PR-7040",
+      "name": "Glide 7x4 Long-Range Propellers (Set of 4)",
+      "category": "propellers",
+      "price": 7.99,
+      "description": "A two-blade 7-inch prop tuned for efficiency, not punch. Lower disc loading and a gentle pitch curve stretch cruise time on 7-inch long-range rigs, with a smooth power band that keeps Li-Ion packs in their comfort zone.",
+      "images": [
+        { "src": "/images/products/glide-7040-props-1.jpg", "alt": "Glide 7x4 two-blade long-range propeller set" },
+        { "src": "/images/products/glide-7040-props-2.jpg", "alt": "Glide 7x4 propeller blade profile detail" }
+      ],
+      "specs": {
+        "Size": "7 inch",
+        "Pitch": "4.0",
+        "Blades": "2",
+        "Hub": "5 mm, M5 mount",
+        "Weight": "7.8 g per prop",
+        "Material": "Glass-fiber nylon",
+        "Set": "2x CW + 2x CCW"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "vx2207-motor",
+      "sku": "PWS-MO-2207",
+      "name": "VX2207 1860KV Brushless Motor",
+      "category": "motors",
+      "price": 21.99,
+      "description": "The freestyle workhorse. A 22x07 stator wound at 1860KV for 6S delivers near 1.9 kg of thrust per corner on a 5.1-inch tri-blade, with unidirectional bearings and a hollow titanium-alloy shaft keeping mass where it matters. Smooth enough for cinematic lines, angry enough for power loops.",
+      "images": [
+        { "src": "/images/products/vx2207-motor-1.jpg", "alt": "VX2207 1860KV brushless motor, side profile" },
+        { "src": "/images/products/vx2207-motor-2.jpg", "alt": "VX2207 motor bell and winding detail" }
+      ],
+      "specs": {
+        "Stator": "22x07",
+        "KV": "1860KV (6S)",
+        "Configuration": "12N14P",
+        "Shaft": "Hollow titanium alloy",
+        "Mounting": "16x16 mm, M3",
+        "Weight": "33.8 g",
+        "Max thrust": "1.88 kg (6S, 5.1-inch tri-blade)"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "mx1404-motor",
+      "sku": "PWS-MO-1404",
+      "name": "MX1404 3850KV Micro Motor",
+      "category": "motors",
+      "price": 15.99,
+      "description": "A 1404 micro motor for sub-250 g builds that refuses to fly like one. 3850KV on 4S gives 3.5-inch rigs genuine freestyle authority, while 9.2 g per corner keeps the whole quad under the registration line with room to spare.",
+      "images": [
+        { "src": "/images/products/mx1404-motor-1.jpg", "alt": "MX1404 3850KV micro brushless motor" },
+        { "src": "/images/products/mx1404-motor-2.jpg", "alt": "MX1404 micro motor mounting base detail" }
+      ],
+      "specs": {
+        "Stator": "14x04",
+        "KV": "3850KV (4S)",
+        "Configuration": "9N12P",
+        "Shaft": "1.5 mm steel",
+        "Mounting": "12x12 mm, M2",
+        "Weight": "9.2 g",
+        "Max thrust": "540 g (4S, 3.5-inch prop)"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "surge-55a-esc",
+      "sku": "PWS-ES-5504",
+      "name": "Surge 55A 4-in-1 ESC (AM32)",
+      "category": "escs",
+      "price": 58.99,
+      "description": "A 55 A-per-corner 4-in-1 running open-source AM32 firmware, with the current headroom to shrug off 6S punch-outs. Real copper mass in the power plane, an onboard current sensor for accurate mAh tracking, and standard 30.5 mm mounting for any full-size stack.",
+      "images": [
+        { "src": "/images/products/surge-55a-esc-1.jpg", "alt": "Surge 55A 4-in-1 ESC board, top view" },
+        { "src": "/images/products/surge-55a-esc-2.jpg", "alt": "Surge 55A ESC MOSFET and solder pad detail" }
+      ],
+      "specs": {
+        "Continuous current": "55 A x4",
+        "Burst current": "65 A (10 s)",
+        "Input": "3–6S LiPo",
+        "Firmware": "AM32",
+        "Current sensor": "Onboard",
+        "Mounting": "30.5x30.5 mm, M3",
+        "Weight": "14.6 g"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "falcon-f7-fc",
+      "sku": "PWS-FC-0722",
+      "name": "Falcon F7 Flight Controller",
+      "category": "flight-controllers",
+      "price": 43.99,
+      "description": "An F722 board built around a soft-mounted ICM-42688-P gyro that stays quiet on even rough builds. Six UARTs, 16 MB of blackbox flash, and dual regulated rails — 5 V for peripherals, 9 V for digital or analog video — leave nothing fighting for power or ports.",
+      "images": [
+        { "src": "/images/products/falcon-f7-fc-1.jpg", "alt": "Falcon F7 flight controller board, top view" },
+        { "src": "/images/products/falcon-f7-fc-2.jpg", "alt": "Falcon F7 gyro and UART pad detail" }
+      ],
+      "specs": {
+        "MCU": "STM32F722",
+        "Gyro": "ICM-42688-P, soft-mounted",
+        "Blackbox": "16 MB flash",
+        "UARTs": "6",
+        "BEC": "5 V 2.5 A + 9 V 2 A",
+        "Input": "2–6S LiPo",
+        "Mounting": "30.5x30.5 mm, M3"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "sparrow-f405-aio",
+      "sku": "PWS-FC-0435",
+      "name": "Sparrow F405 AIO (35A ESC)",
+      "category": "flight-controllers",
+      "price": 52.99,
+      "description": "A whole stack on one 25.5 mm board: F405 flight controller fused with a 35 A 4-in-1 ESC for toothpicks, 3.5-inch builds and anything chasing minimum weight. One board, four wires to the motors, done.",
+      "images": [
+        { "src": "/images/products/sparrow-f405-aio-1.jpg", "alt": "Sparrow F405 AIO board with integrated 35A ESC" },
+        { "src": "/images/products/sparrow-f405-aio-2.jpg", "alt": "Sparrow F405 AIO motor pad detail" }
+      ],
+      "specs": {
+        "MCU": "STM32F405",
+        "Gyro": "ICM-42688-P",
+        "ESC": "35 A x4, AM32",
+        "Input": "2–6S LiPo",
+        "BEC": "5 V 2 A",
+        "Mounting": "25.5x25.5 mm, M2",
+        "Weight": "8.9 g"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "volt-6s-1300",
+      "sku": "PWS-BA-6130",
+      "name": "Volt 6S 1300mAh 120C LiPo",
+      "category": "batteries",
+      "price": 33.99,
+      "description": "The 5-inch freestyle standard. Graded cells matched by internal resistance hold voltage through full-throttle punch-outs instead of folding, and the 120C rating is measured, not marketing. XT60 with 12 AWG leads, ready for the pit bag.",
+      "images": [
+        { "src": "/images/products/volt-6s-1300-1.jpg", "alt": "Volt 6S 1300mAh 120C LiPo battery pack" },
+        { "src": "/images/products/volt-6s-1300-2.jpg", "alt": "Volt 6S LiPo XT60 connector and lead detail" }
+      ],
+      "specs": {
+        "Voltage": "22.2 V (6S)",
+        "Capacity": "1300 mAh",
+        "Discharge": "120C continuous",
+        "Connector": "XT60, 12 AWG",
+        "Weight": "204 g",
+        "Dimensions": "75x38x48 mm"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "volt-4s-850",
+      "sku": "PWS-BA-4085",
+      "name": "Volt 4S 850mAh 100C LiPo",
+      "category": "batteries",
+      "price": 17.99,
+      "description": "A light 4S pack sized for 3 to 3.5-inch micros. Keeps sub-250 builds under the line while still delivering honest 100C punch, with an XT30 and thin flexible leads that route cleanly on tight frames.",
+      "images": [
+        { "src": "/images/products/volt-4s-850-1.jpg", "alt": "Volt 4S 850mAh 100C LiPo battery pack" },
+        { "src": "/images/products/volt-4s-850-2.jpg", "alt": "Volt 4S LiPo XT30 connector detail" }
+      ],
+      "specs": {
+        "Voltage": "14.8 V (4S)",
+        "Capacity": "850 mAh",
+        "Discharge": "100C continuous",
+        "Connector": "XT30, 16 AWG",
+        "Weight": "98 g",
+        "Dimensions": "58x30x31 mm"
+      },
+      "stripePriceId": "",
+      "inStock": false,
+      "featured": false
+    },
+    {
+      "id": "hawkeye-hx1-goggles",
+      "sku": "PWS-FP-HX01",
+      "name": "HawkEye HX1 FPV Goggles",
+      "category": "fpv",
+      "price": 139.0,
+      "description": "Analog goggles that get the fundamentals right: dual 960x540 LCDs with a comfortable 42-degree field of view, a genuinely sensitive 48-channel diversity receiver, and onboard DVR so the clip of that gap is never lost. Runs on a standard 2S 18650 sled.",
+      "images": [
+        { "src": "/images/products/hawkeye-hx1-goggles-1.jpg", "alt": "HawkEye HX1 FPV goggles, front three-quarter view" },
+        { "src": "/images/products/hawkeye-hx1-goggles-2.jpg", "alt": "HawkEye HX1 goggles antenna and module detail" }
+      ],
+      "specs": {
+        "Display": "Dual 2.7-inch LCD, 960x540",
+        "Field of view": "42 degrees",
+        "Receiver": "5.8 GHz, 48CH diversity",
+        "DVR": "Onboard, microSD",
+        "Power": "2S 18650 sled (not included)",
+        "Weight": "186 g"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "owl-nano-camera",
+      "sku": "PWS-FP-1200",
+      "name": "Owl Nano 1200TVL FPV Camera",
+      "category": "fpv",
+      "price": 23.99,
+      "description": "A nano camera with a 1/1.8-inch sensor that handles sunset flights and shaded bandos without blooming out. Sub-10 ms latency keeps the feed honest, and the 4:3 / 16:9 switch means it drops into any rig without compromise.",
+      "images": [
+        { "src": "/images/products/owl-nano-camera-1.jpg", "alt": "Owl Nano 1200TVL FPV camera, front lens view" },
+        { "src": "/images/products/owl-nano-camera-2.jpg", "alt": "Owl Nano FPV camera side bracket detail" }
+      ],
+      "specs": {
+        "Sensor": "1/1.8-inch CMOS",
+        "Resolution": "1200TVL",
+        "Lens": "2.1 mm",
+        "Aspect ratio": "4:3 / 16:9 switchable",
+        "Latency": "Under 10 ms",
+        "Weight": "3.9 g"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "beacon-vtx-800",
+      "sku": "PWS-FP-0800",
+      "name": "Beacon 5.8GHz VTX (25–800mW)",
+      "category": "fpv",
+      "price": 27.99,
+      "description": "A clean analog video transmitter with real output at every power step, from a legal 25 mW for race day up to 800 mW for deep long-range penetration. SmartAudio control means channel and power changes happen from the goggles, not the field bench.",
+      "images": [
+        { "src": "/images/products/beacon-vtx-800-1.jpg", "alt": "Beacon 5.8GHz video transmitter, top view" },
+        { "src": "/images/products/beacon-vtx-800-2.jpg", "alt": "Beacon VTX MMCX antenna connector detail" }
+      ],
+      "specs": {
+        "Output power": "25 / 200 / 400 / 800 mW",
+        "Control": "SmartAudio",
+        "Antenna": "MMCX",
+        "Input": "7–26 V",
+        "Channels": "48",
+        "Weight": "5.4 g"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "raptor-5-frame",
+      "sku": "PWS-FR-0223",
+      "name": "Raptor 5-Inch Freestyle Frame Kit",
+      "category": "frames",
+      "price": 42.99,
+      "description": "A true-X freestyle frame cut from T700 carbon with 5 mm arms that shrug off the crash log. Replaceable arms bolt on individually, the 223 mm wheelbase swings up to 5.2-inch props, and both 30.5 and 20 mm stack mounts fit whatever electronics you run.",
+      "images": [
+        { "src": "/images/products/raptor-5-frame-1.jpg", "alt": "Raptor 5-inch freestyle frame kit, top view" },
+        { "src": "/images/products/raptor-5-frame-2.jpg", "alt": "Raptor frame arm and hardware detail" }
+      ],
+      "specs": {
+        "Wheelbase": "223 mm",
+        "Arms": "5 mm T700 carbon, replaceable",
+        "Prop size": "Up to 5.2 inch",
+        "Stack mounting": "30.5x30.5 + 20x20 mm",
+        "Camera size": "19–21 mm micro",
+        "Weight": "98 g"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "tango-35-frame",
+      "sku": "PWS-FR-0156",
+      "name": "Tango 3.5-Inch Ultralight Frame",
+      "category": "frames",
+      "price": 29.99,
+      "description": "A 156 mm ultralight frame that keeps full freestyle geometry under 35 g. Designed around AIO boards and nano cams for clean sub-250 builds, with enough arm stiffness to stay locked in through dives that usually make small frames sing.",
+      "images": [
+        { "src": "/images/products/tango-35-frame-1.jpg", "alt": "Tango 3.5-inch ultralight frame, top view" },
+        { "src": "/images/products/tango-35-frame-2.jpg", "alt": "Tango frame carbon plate detail" }
+      ],
+      "specs": {
+        "Wheelbase": "156 mm",
+        "Arms": "4 mm carbon, unibody",
+        "Prop size": "Up to 3.5 inch",
+        "Stack mounting": "25.5x25.5 + 20x20 mm",
+        "Camera size": "Nano, 14 mm",
+        "Weight": "34 g"
+      },
+      "stripePriceId": "",
+      "inStock": true,
+      "featured": false
+    }
+  ]
+}

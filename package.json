@@ -1,0 +1,25 @@
+{
+  "name": "modular-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data-driven Next.js storefront with Stripe Checkout. All content lives in /data/store.json.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "placeholders": "python3 scripts/generate-placeholders.py"
+  },
+  "dependencies": {
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "stripe": "^18.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.6",
+    "tailwindcss": "^4.0.6"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
